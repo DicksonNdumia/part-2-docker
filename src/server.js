@@ -3,6 +3,8 @@ import chalk from "chalk";
 import cors from "cors";
 import dotenv from "dotenv";
 import pool from "./config/db.config.js";
+import { myLogger } from "./middlewares/log/isLogged.js";
+import { limiter } from "./middlewares/helper/rateLimiter.js";
 
 dotenv.config();
 
